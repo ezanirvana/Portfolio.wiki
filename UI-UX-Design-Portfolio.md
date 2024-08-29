@@ -22,3 +22,17 @@ Description: As a UI/UX designer at a ride-hailing company, I was responsible fo
 [View Figma file](https://www.figma.com/design/3AFnqubRz8jfBAe55ryCo9/E-learning?node-id=822-10689&t=TeeOr1Uaw2P9jPjp-1)
 
 Description: Goldstar Education is an e-learning platform designed to provide comprehensive solutions for students' learning needs. With various services such as the Tuition Centre, which offers a collaborative learning environment with professional tutors, students can feel more productive and maintain full concentration in a supportive setting. For those who prefer the comfort of home, our Home Tuition service brings private tutors directly to the student's location, ensuring a personalized learning method that suits each individual's needs without dealing with traffic jams and allowing for more family time. We also offer consultation and guidance services for transferring schools and universities, helping students find the institution that best matches their potential. Goldstar Education collaborates with professional admissions teams and provides access to various scholarships for both academic and non-academic achievements across different parts of the world. Additionally, for certified test preparation, our platform offers measured guidance and guarantees the best results with the support of experienced tutors. Through Goldstar Education, students can benefit from a flexible E-Learning system to study anytime and anywhere, as well as an Online Tuition service that includes interactive real-time whiteboards for direct discussions with chosen tutors. The platform is supported by features such as interactive videos, comprehensive exercises, and a grade book to monitor overall learning progress. Goldstar Education ensures that every student has access to the best education tailored to their needs and preferences.
+
+
+**4. E-commerce**
+[View Figma file](https://www.figma.com/design/9flJKKgOTmh00CVXC3R4wy/Tokomutu-2.0-(c)?m=auto&t=5U18JtN4EIvlS0Ln-6)
+
+Description: I developed a marketplace website specifically for local UMKM selling products that meet the Indonesian National Standard (SNI). The platform is designed to showcase high-quality products that comply with national standards, ensuring trust and safety for consumers. Additionally, the website provides detailed information about the producers, including company profiles and certifications, to enhance transparency and credibility.
+
+Website does not facilitate direct transactions. Instead, customers can browse the product catalog, check certifications, and select their desired products before contacting the producers directly via WhatsApp to make a purchase. This approach fosters a more personal connection between producers and consumers, supporting direct negotiations on price or product details.
+
+With this platform, We aim to help local UMKM increase the visibility and competitiveness of their products in a broader market, while also building consumer trust in locally produced goods that meet SNI standards. The website serves as an effective marketing tool for UMKM to promote their products more transparently and directly to customers.
+
+**5. Additional**
+Technical Writing
+[View Notion](https://www.figma.com/design/nQdVWju7uis7N6N1uGYV73/VEM-TBIGSys-v.2?node-id=3132-20443&t=gplNsv1f96eC1dnL-1)
